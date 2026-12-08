@@ -1,0 +1,107 @@
+# SmartLead AI - ML Engine Configuration
+dataset:
+  raw_path: "ml_engine/data/raw/Leads.csv"
+  processed_dir: "ml_engine/data/processed"
+  expected_columns: 37
+  target_column: "Converted"
+
+  identifier_columns:
+    - "Prospect ID"
+    - "Lead Number"
+
+  constant_columns:
+    - "Magazine"
+    - "Receive More Updates About Our Courses"
+    - "Update me on Supply Chain Content"
+    - "Get updates on DM Content"
+    - "I agree to pay the amount through cheque"
+
+  leakage_columns:
+    - "Tags"
+    - "Lead Quality"
+    - "Lead Profile"
+    - "Last Notable Activity"
+    - "Asymmetrique Activity Index"
+    - "Asymmetrique Profile Index"
+    - "Asymmetrique Activity Score"
+    - "Asymmetrique Profile Score"
+
+  select_placeholder_columns:
+    - "Specialization"
+    - "How did you hear about X Education"
+    - "Lead Profile"
+    - "City"
+
+  numeric_columns:
+    - "TotalVisits"
+    - "Total Time Spent on Website"
+    - "Page Views Per Visit"
+
+  categorical_columns:
+    - "Lead Origin"
+    - "Lead Source"
+    - "Do Not Email"
+    - "Do Not Call"
+    - "Last Activity"
+    - "Country"
+    - "Specialization"
+    - "How did you hear about X Education"
+    - "What is your current occupation"
+    - "What matters most to you in choosing a course"
+    - "Search"
+    - "Newspaper Article"
+    - "X Education Forums"
+    - "Newspaper"
+    - "Digital Advertisement"
+    - "Through Recommendations"
+    - "City"
+    - "A free copy of Mastering The Interview"
+
+splitting:
+  random_state: 42
+  test_size: 0.15
+  val_size: 0.15  # 15% of total (~17.65% of train+val)
+  stratify: true
+
+preprocessing:
+  outlier_iqr_multiplier: 3.0
+  rare_category_min_freq: 0.01
+  scale_numeric: true
+
+training:
+  cv_folds: 5
+  primary_metric: "roc_auc"
+  models:
+    logistic_regression:
+      max_iter: 1000
+      C: 1.0
+      class_weight: "balanced"
+    decision_tree:
+      max_depth: 6
+      min_samples_split: 20
+      min_samples_leaf: 10
+      class_weight: "balanced"
+    random_forest:
+      n_estimators: 200
+      max_depth: 10
+      min_samples_split: 10
+      min_samples_leaf: 5
+      class_weight: "balanced"
+    gradient_boosting:
+      n_estimators: 150
+      learning_rate: 0.08
+      max_depth: 4
+      subsample: 0.85
+    xgboost:
+      n_estimators: 200
+      learning_rate: 0.07
+      max_depth: 4
+      subsample: 0.85
+      colsample_bytree: 0.85
+      eval_metric: "logloss"
+
+scoring:
+  thresholds:
+    high_min: 80
+    medium_min: 50
+    low_min: 0

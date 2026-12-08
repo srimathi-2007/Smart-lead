@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "Total Time Spent on Website",
+    "importance": 0.13034,
+    "raw_importance": 235.0
+  },
+  {
+    "feature": "engagement_intensity",
+    "importance": 0.09706,
+    "raw_importance": 175.0
+  },
+  {
+    "feature": "avg_time_per_visit",
+    "importance": 0.09262,
+    "raw_importance": 167.0
+  },
+  {
+    "feature": "Last Activity_SMS Sent",
+    "importance": 0.06545,
+    "raw_importance": 118.0
+  },
+  {
+    "feature": "Page Views Per Visit",
+    "importance": 0.05103,
+    "raw_importance": 92.0
+  },
+  {
+    "feature": "pages_x_visits",
+    "importance": 0.04049,
+    "raw_importance": 73.0
+  },
+  {
+    "feature": "TotalVisits",
+    "importance": 0.03993,
+    "raw_importance": 72.0
+  },
+  {
+    "feature": "is_working_professional",
+    "importance": 0.03605,
+    "raw_importance": 65.0
+  },
+  {
+    "feature": "Last Activity_Email Opened",
+    "importance": 0.02773,
+    "raw_importance": 50.0
+  },
+  {
+    "feature": "has_specialization",
+    "importance": 0.02607,
+    "raw_importance": 47.0
+  },
+  {
+    "feature": "Lead Origin_Lead Add Form",
+    "importance": 0.02052,
+    "raw_importance": 37.0
+  },
+  {
+    "feature": "City_Missing",
+    "importance": 0.01886,
+    "raw_importance": 34.0
+  },
+  {
+    "feature": "What matters most to you in choosing a course_Better Career Prospects",
+    "importance": 0.01608,
+    "raw_importance": 29.0
+  },
+  {
+    "feature": "contactable_flag",
+    "importance": 0.01553,
+    "raw_importance": 28.0
+  },
+  {
+    "feature": "City_Mumbai",
+    "importance": 0.01442,
+    "raw_importance": 26.0
+  },
+  {
+    "feature": "Lead Origin_Landing Page Submission",
+    "importance": 0.01331,
+    "raw_importance": 24.0
+  },
+  {
+    "feature": "Lead Origin_API",
+    "importance": 0.01276,
+    "raw_importance": 23.0
+  },
+  {
+    "feature": "A free copy of Mastering The Interview_No",
+    "importance": 0.01276,
+    "raw_importance": 23.0
+  },
+  {
+    "feature": "Lead Source_Welingak Website",
+    "importance": 0.0122,
+    "raw_importance": 22.0
+  },
+  {
+    "feature": "Last Activity_Other",
+    "importance": 0.0122,
+    "raw_importance": 22.0
+  }
+]
